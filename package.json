@@ -30,8 +30,8 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@infernus/core": "^0.16.3",
-    "@infernus/fs": "^0.16.0",
+    "@infernus/core": "^0.16.4",
+    "@infernus/fs": "^0.16.1",
     "winston": "^3.19.0"
   },
   "devDependencies": {
